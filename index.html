@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Festa di Laurea</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
 
 <style>
@@ -117,29 +118,27 @@ src="https://maps.google.com/maps?q=Via%20Brodolini%2010%20Pontedera&t=&z=15&ie=
 </iframe>
 </div>
 
-<form>
+<form action="https://script.google.com/macros/s/AKfycbyEyy6A6RVlFUBU4wYmoLdbbjS7fZkVNymdyi2_BQHKLhaGDxlWEOTpr8dsLCIFnhJilA/exec" method="POST">
 
 <label>Nome e Cognome</label>
 <input type="text" name="nome" required>
 
 <label>Parteciperai?</label>
-<select name="presenza">
+<select name="presenza" required>
 <option value="">Seleziona</option>
 <option value="si">Sì</option>
 <option value="no">No</option>
 </select>
 
 <label>Quanti siete?</label>
-<input type="number" min="1" max="3">
+<input type="number" name="persone" min="1" max="3">
 
 <label>Allergie o intolleranze</label>
-<textarea></textarea>
-
-
+<textarea name="allergie"></textarea>
 
 <button type="submit">Invia conferma</button>
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe2Nj_cPtG78JDAcVRHCPETe3DCXZ7zyGuCxWejyF9kCnTHhQ/viewform?embedded=true" width="640" height="915" frameborder="0" marginheight="0" marginwidth="0">Caricamento…</iframe>
+</form>
 
 </div>
 
